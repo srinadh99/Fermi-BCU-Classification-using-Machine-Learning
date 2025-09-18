@@ -1,2 +1,4 @@
 # Fermi-BCU-Classification-using-Machine-Learning
 Machine Learning for Fermi Blazar candidates of an unknown type (BCUs) classification.
+
+We build supervised models to classify blazar candidates of unknown type (BCUs) in the Fermi-LAT 4FGL catalog using 23 gamma-ray/ancillary parameters. Exploring every combination of the first 23 features, we train Random Forests, SVMs, and shallow ANNs. We find that more features do not necessarily improve accuracy: the best results arise from compact subsets (≈8–12 features). To ensure reliability, we adopt a consensus-with-confidence scheme that labels a BCU only when ≥2 models agree and their probabilities exceed a threshold; otherwise it is left UNKNOWN. Applying this to 1312 BCUs yields 724 BL Lac and 332 FSRQ candidates, with 256 remaining unclassified due to insufficient agreement. The approach offers feature-efficient, transparent, and trustworthy labeling for high-energy source catalogs.
